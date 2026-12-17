@@ -1,0 +1,2 @@
+# Adaptive-Diffusion-Transformers-for-Financial-Time-Series-Forecasting
+A little exploration of diffusion models and Transformers for financial time-series forecasting! Inspired by Diffolio, I'm experimenting with adaptive correlation regularization, regime-aware attention, multi-horizon forecasting, and flow matching to see how well generative AI captures market dynamics and uncertainty for portfolio optimization.
